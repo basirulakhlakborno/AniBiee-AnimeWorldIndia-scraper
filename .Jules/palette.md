@@ -1,0 +1,3 @@
+## 2024-05-24 - Avoid Dead-End Error Pages and Standardize Dark Mode Focus
+**Learning:** Found that 404 and 403 pages lacked a clear exit path back to the home page, creating a dead-end user flow. Additionally, interactive elements on dark backgrounds need explicit focus states (like `outline: 2px solid #ffffff; outline-offset: 2px;`) to remain visible for keyboard navigation, as default browser focus rings often blend into dark themes.
+**Action:** Always include a "Return to Homepage" action on error pages. When adding secondary UI actions on dark themes, use glassmorphism patterns for consistency and ensure explicit high-contrast focus rings are applied for accessibility.
