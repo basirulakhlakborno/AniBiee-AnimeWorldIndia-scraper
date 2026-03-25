@@ -1,0 +1,4 @@
+
+## 2024-05-20 - [Dead-end Pages on Dark Backgrounds]
+**Learning:** Secondary actions (like "Return to Home") on dark, heavily-styled error pages (like 404/403 pages) look more integrated and intentional when using a glassmorphism effect (semi-transparent background with backdrop-filter) combined with a clear focus-visible outline for keyboard users, rather than generic transparent buttons that can blend into the background too much. Dead-end pages without a clear escape hatch cause high user frustration.
+**Action:** When adding secondary fallback actions on dark-themed or photo-background error pages in this app, utilize the glassmorphism pattern with `rgba(255,255,255,0.1)`, backdrop-blur, hover vertical translation, and a `2px solid #ffffff` focus outline to ensure both aesthetic consistency and accessibility. Always ensure error pages provide a clear return path.
