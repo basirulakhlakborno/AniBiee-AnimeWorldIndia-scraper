@@ -1,0 +1,3 @@
+## 2024-05-24 - explicit return paths on error pages
+**Learning:** Error pages (like 403 and 404) on dark backgrounds need explicit, clearly styled return paths to prevent users from getting trapped. Glassmorphism styling works exceptionally well for these secondary actions on dark themes.
+**Action:** Always include a clearly styled "Return to Homepage" button on error pages. When working with dark themes or full-screen backgrounds, apply the `.home-button` glassmorphism pattern (`rgba(255,255,255,0.1)` background with `backdrop-filter: blur()`) to maintain visual hierarchy while providing a clear escape route. Ensure keyboard accessibility with explicit `:focus-visible` styling (`outline: 2px solid #ffffff; outline-offset: 2px;`).
