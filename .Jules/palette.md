@@ -1,0 +1,3 @@
+## 2026-03-29 - Prevent Dead-End Error Pages and Enhance Dark UI Interactions
+**Learning:** Users encountering an error page (404/403) without a clear action path experience dead-end flows. Additionally, secondary interactive elements on dark, complex backgrounds (like the 404 page) benefit greatly from a 'glassmorphism' aesthetic and require strong ':focus-visible' outlines (e.g., 'outline: 2px solid #ffffff') to ensure keyboard accessibility.
+**Action:** Always provide a 'Return to Homepage' link on error pages. When styling secondary actions on dark backgrounds, use 'rgba(255, 255, 255, 0.1)' with 'backdrop-filter: blur' and explicit focus outlines for consistency and accessibility.
