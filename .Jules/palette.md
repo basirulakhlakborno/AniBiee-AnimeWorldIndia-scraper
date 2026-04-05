@@ -1,0 +1,3 @@
+## 2024-04-05 - Error Page UX & Glassmorphism Pattern
+**Learning:** Dead-end error flows (like 404 and 403 pages without navigation) lead to poor UX. Secondary actions on dark backgrounds (like the "Return to Homepage" button) benefit from a glassmorphism style for consistency, but interactive elements on dark backgrounds must explicitly use `outline: 2px solid #ffffff; outline-offset: 2px;` for `:focus-visible` states to ensure keyboard accessibility.
+**Action:** Always include a "Return to Homepage" interaction path on error pages. When using the glassmorphism design pattern (`rgba(255, 255, 255, 0.1)` background, backdrop blur, hover translation) for secondary buttons on dark backgrounds, always apply the explicit `:focus-visible` white outline for a11y compliance.
