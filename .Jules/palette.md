@@ -1,0 +1,3 @@
+## 2024-05-19 - Avoid Dead-End Error Pages
+**Learning:** Error pages (like 403 and 404) without explicit navigation paths create dead-end user flows, causing frustration. Users may not intuitively use browser back buttons, especially if they landed directly on the error page.
+**Action:** Always include an explicit "Return to Homepage" (or similar safe fallback) interaction path on error pages. Use consistent, accessible styling (like glassmorphism for dark themes) with clear focus states to ensure it's easily discoverable and usable.
