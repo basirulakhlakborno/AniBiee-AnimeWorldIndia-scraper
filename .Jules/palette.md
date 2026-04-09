@@ -1,0 +1,3 @@
+## 2025-05-18 - Prevent Dead-End Flows on Error Pages
+**Learning:** Static error pages (like 403 and 404) without explicit recovery actions create frustrating "dead-end" user flows, particularly for users navigating via keyboard or assistive technologies. Using a highly visible "Return to Homepage" link improves recovery.
+**Action:** Always include a clearly styled, accessible return action on error pages. When working with dark themes, apply a glassmorphism style (`background: rgba(255, 255, 255, 0.1)`, `backdrop-filter: blur()`) with a vertical translate hover effect and an explicit `focus-visible` outline for consistency and accessibility.
