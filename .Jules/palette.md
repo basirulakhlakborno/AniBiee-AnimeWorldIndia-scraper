@@ -1,0 +1,3 @@
+## 2025-02-15 - Prevent dead ends on static error pages
+**Learning:** Static error pages (like 404 and 403) without navigation options result in user dead ends. Additionally, secondary UI actions on dark backgrounds benefit visually from a glassmorphism style (semi-transparent white background with backdrop blur), and require explicit `:focus-visible` styling (e.g., `outline: 2px solid #ffffff; outline-offset: 2px;`) for proper keyboard accessibility against dark themes.
+**Action:** Always provide a clear "Return to Homepage" link/button on error pages. Apply glassmorphism styling (`rgba(255, 255, 255, 0.1)` bg with `backdrop-filter: blur(10px)`) and explicit focus rings for interactive elements on dark backgrounds to ensure consistency and accessibility.
