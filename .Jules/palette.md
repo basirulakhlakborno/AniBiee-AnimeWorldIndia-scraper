@@ -1,0 +1,3 @@
+## 2024-04-17 - Prevent Dead-Ends on Static Error Pages
+**Learning:** Static error pages (like 404/403) frequently omit explicit return paths when relying solely on browser history or when they are part of API backends serving fallback UI, resulting in user dead-ends.
+**Action:** Always include a clearly styled, accessible 'Return to Homepage' link (`<a href="/">`) with the consistent glassmorphism button pattern (`.home-button`) on all standalone dark-themed error pages to guide users back to safety.
