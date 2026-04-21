@@ -1,0 +1,3 @@
+## 2025-05-18 - Prevent Dead-End Error Pages
+**Learning:** Static error pages (like 403 and 404) often leave users at a dead end without a clear path forward, which is poor UX. Furthermore, when adding interactive elements to dark mode UI, native focus outlines often lack sufficient contrast, leading to poor keyboard accessibility.
+**Action:** Always provide an explicit "Return to Homepage" link/button on error pages. When adding interactive elements on dark backgrounds, use `outline: 2px solid #ffffff; outline-offset: 2px;` for `:focus-visible` states to ensure screen reader and keyboard accessibility, and ensure decorative icons use `aria-hidden="true"`.
