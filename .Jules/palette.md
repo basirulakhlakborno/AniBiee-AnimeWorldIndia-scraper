@@ -1,0 +1,3 @@
+## 2024-05-24 - explicit return paths on error pages
+**Learning:** Error pages without clear return actions create dead-end user flows, particularly for users navigating via keyboard or assistive technologies. Secondary UI actions on dark backgrounds benefit from glassmorphism styles and explicit focus states for accessibility and visual consistency.
+**Action:** Always include an explicit 'Return to Homepage' interaction path on error pages (like 403 and 404). For dark themes, use existing glassmorphism patterns and ensure keyboard accessibility by applying `outline: 2px solid #ffffff; outline-offset: 2px;` to `:focus-visible` states.
