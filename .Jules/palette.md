@@ -1,0 +1,3 @@
+## 2025-05-15 - Explicit Return Paths on Error Pages
+**Learning:** Users arriving at 403 or 404 error pages via broken links or unauthorized API endpoints can easily get stuck in dead-end flows. The error message explicitly states "return to the homepage" but no clickable link or button was provided, causing a poor user experience.
+**Action:** Always provide explicit, accessible calls-to-action (like a "Return to Homepage" link) on error pages. Apply consistent glassmorphism styles (`background: rgba(255, 255, 255, 0.1)`, `backdrop-filter: blur(10px)`) and explicit focus states (`outline: 2px solid #ffffff; outline-offset: 2px`) for secondary actions on dark backgrounds to ensure they are both discoverable and keyboard accessible.
