@@ -1,0 +1,3 @@
+## 2024-05-01 - Add Explicit Return Paths to Error Pages
+**Learning:** Static error pages (like 403 and 404) without clear navigation options create dead-end user flows, particularly when users encounter them unexpectedly.
+**Action:** Always include an explicit, visually distinct "Return to Homepage" interaction path on error pages. When dealing with dark backgrounds, utilize the glassmorphism design pattern for secondary UI actions to maintain visual consistency while providing clear interactivity. Ensure proper semantic HTML (`<main>`) and keyboard accessibility (`:focus-visible`) are maintained.
