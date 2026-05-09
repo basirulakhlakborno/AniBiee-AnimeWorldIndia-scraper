@@ -1,0 +1,3 @@
+## 2025-02-14 - Prevent Dead-End Error Pages with Accessible Interaction Paths
+**Learning:** Static error pages (like 404 and 403) frequently result in dead-end user flows when they only display an error message without an explicit navigation path back to functional areas of the application.
+**Action:** Always include a clearly visible, accessible "Return to Homepage" interaction path on error pages. When dealing with dark mode or complex backgrounds, utilize consistent glassmorphism styles (e.g., `rgba(255, 255, 255, 0.1)`, `backdrop-filter: blur(10px)`) combined with explicit `:focus-visible` outlines (`outline: 2px solid #ffffff; outline-offset: 2px;`) to ensure secondary UI elements remain both visually distinct and keyboard accessible.
