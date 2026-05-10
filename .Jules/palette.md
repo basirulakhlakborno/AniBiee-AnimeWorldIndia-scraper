@@ -1,0 +1,3 @@
+## 2025-02-23 - Prevent Dead-End User Flows on Error Pages
+**Learning:** Found that custom error pages (like 403 Forbidden and 404 Not Found) previously lacked explicit interactive navigation options back to the functional core of the application, leading to a dead-end user flow.
+**Action:** Implemented a visible "Return to Homepage" button on these error pages, using a consistent glassmorphism style, keyboard accessible hover, and focus states. Always ensure that users have an easy recovery path from error states.
