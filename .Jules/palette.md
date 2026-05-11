@@ -1,0 +1,3 @@
+## 2025-02-28 - Prevent Dead-End Error Pages
+**Learning:** Static error pages (like 403 and 404) without navigation options trap users in a dead-end flow, leading to frustration and site abandonment.
+**Action:** Always provide an explicit, keyboard-accessible "Return to Homepage" link or button on error pages to ensure a clear escape path. Use consistent styling (like glassmorphism for dark themes) and ensure focus visible states are present for accessibility.
