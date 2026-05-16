@@ -1,0 +1,3 @@
+## 2026-05-16 - Prevent dead-end user flows on error pages
+**Learning:** Error pages (like 403 and 404) should include an explicit 'Return to Homepage' interaction path to prevent dead-end user flows. Secondary UI actions on dark backgrounds should use the glassmorphism style for consistency.
+**Action:** Always include navigation options on error pages. When adding secondary actions on dark backgrounds, use glassmorphism CSS (e.g. `rgba(255, 255, 255, 0.1)` background, backdrop blur, hover states, and `:focus-visible` outlines) to ensure stylistic consistency and accessibility.
