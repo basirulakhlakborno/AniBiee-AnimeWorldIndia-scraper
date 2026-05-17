@@ -1,0 +1,3 @@
+## 2024-05-17 - Error Page Return Action
+**Learning:** Static error pages (like 403, 404) without explicit secondary actions create frustrating "dead-end" states where users must rely on browser controls to escape. Interactive elements layered over dark themes or custom backgrounds need strict `:focus-visible` styling (e.g., `outline: 2px solid #ffffff; outline-offset: 2px`) for keyboard accessibility.
+**Action:** Always provide an explicit "Return to Homepage" (or similar) navigational escape hatch within error views. Ensure all interactive components implement an accessible focus ring strategy that contrasts clearly against the application's thematic background.
