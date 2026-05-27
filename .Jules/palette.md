@@ -1,0 +1,3 @@
+## 2024-05-27 - Add Explicit Return Paths and Accessible Focus States on Error Pages
+**Learning:** Static error pages (like 403 and 404) without clear navigation options create dead-end user flows, particularly for users navigating via keyboard. Additionally, glassmorphism components on dark backgrounds require explicit `:focus-visible` outlines to ensure adequate contrast and accessibility during keyboard navigation.
+**Action:** Always provide a clear "Return to Homepage" (or similar) interaction path on error pages. When using glassmorphism design patterns, explicitly define `:focus-visible` states (e.g., `outline: 2px solid #ffffff; outline-offset: 2px;`) to guarantee keyboard accessibility.
