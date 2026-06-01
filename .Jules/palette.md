@@ -1,0 +1,3 @@
+## 2025-06-01 - Add explicit home return path to error pages
+**Learning:** Dead-end error pages (404 and 403) lack an explicit path back to the main application flow, leaving users stranded. Furthermore, applying consistent visual styles (glassmorphism) and explicit focus-visible states is crucial for secondary actions on dark backgrounds.
+**Action:** When designing error pages, always provide an explicit 'Return to Homepage' link. For consistency in dark mode themes, apply glassmorphism styles (`background: rgba(255,255,255,0.1)`, `backdrop-filter: blur(10px)`) and explicitly style `:focus-visible` with a solid white outline to ensure keyboard accessibility.
