@@ -1,0 +1,3 @@
+## 2025-06-14 - Prevent Dead-End Error Pages
+**Learning:** Error pages without explicit return actions can create dead-end user flows, causing users to drop off or rely on browser back buttons. Implementing a clear 'Return to Homepage' action, especially with visual affordances like hover states and explicit focus-visible outlines, significantly improves navigation recovery and keyboard accessibility.
+**Action:** Always provide an explicit, keyboard-accessible return path on static error pages.
