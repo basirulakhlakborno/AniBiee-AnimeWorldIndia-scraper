@@ -1,0 +1,3 @@
+## 2024-05-24 - Explicit Error Recovery Paths
+**Learning:** Error pages (403, 404) lacking explicit recovery actions lead to dead-end user flows. The `.home-button` glassmorphism pattern with its hover state and focus-visible outline is vital for clear interaction states on patterned backgrounds while remaining accessible via keyboard.
+**Action:** Always provide explicit action buttons (like 'Return to Homepage') on error pages and ensure custom interactive elements have high-contrast `:focus-visible` indicators.
