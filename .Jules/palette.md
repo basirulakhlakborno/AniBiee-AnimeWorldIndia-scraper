@@ -1,0 +1,3 @@
+## 2025-02-23 - Added explicit recovery paths in error pages
+**Learning:** Error pages (403/404) lacked an explicit interaction path back to the application, creating dead-end user flows. While a glassmorphism button class existed (`.home-button`), it was unused in the HTML structure.
+**Action:** When working on error or empty state pages, always ensure an explicit, accessible recovery action (like a "Return to Homepage" button) is visually present and keyboard-navigable.
