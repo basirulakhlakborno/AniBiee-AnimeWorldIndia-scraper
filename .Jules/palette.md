@@ -1,0 +1,3 @@
+## 2024-11-20 - Prevent Dead-End User Flows on Error Pages
+**Learning:** Error pages without explicit navigation paths create dead-ends for users, especially for those relying on keyboard navigation or screen readers. Static background images can also obscure default focus outlines, making custom `:focus-visible` critical.
+**Action:** Always provide a clear, accessible interaction path (like a 'Return to Homepage' button) on error pages, and ensure explicit `:focus-visible` styles with sufficient contrast against any background.
