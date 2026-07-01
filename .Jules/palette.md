@@ -1,0 +1,3 @@
+## 2024-05-15 - Add Explicit CTA on Error Pages
+**Learning:** Error pages (like 403 and 404) without explicit call-to-actions can trap users, relying on browser back buttons. Even if an error page explains the situation, providing a clear escape route (like "Return to Homepage") significantly improves user recovery. Glassmorphism styling provides visual hierarchy while maintaining the theme. Explicit `:focus-visible` outlines are crucial for keyboard navigation.
+**Action:** Always include a clear, accessible call-to-action on error pages that provides a safe exit path for the user. Ensure interactive elements have distinct hover states and focus visible outlines for accessibility.
