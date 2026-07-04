@@ -1,0 +1,3 @@
+## 2024-05-14 - Empty State Recovery Paths
+**Learning:** Users encountering an error page (like 403 or 404) often lack a clear recovery path, which leads to abandonment. A visible, accessible CTA to return to the application's starting point reduces friction significantly. The glassmorphism pattern with focus-visible outlines ensures the action is prominent while adhering to WCAG standards and remaining visually cohesive with the dark theme.
+**Action:** Whenever designing error boundaries or empty states, always include a clear, accessible action button (with appropriate ARIA labels and focus states) that provides an immediate path to recovery or navigation, instead of relying solely on browser back functionality.
