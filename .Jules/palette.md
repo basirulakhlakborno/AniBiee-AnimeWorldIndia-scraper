@@ -1,0 +1,3 @@
+## 2025-01-22 - Add return to homepage button on static error pages
+**Learning:** Users on dead ends (404, 403) lack a quick way to return to safety. Without an action, they might abandon the site. Accessible empty states require keyboard focusability.
+**Action:** Always add an accessible CTA button (with `focus-visible` styling) back to the main route for static error pages to keep users engaged and handle navigation gracefully.
